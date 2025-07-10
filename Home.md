@@ -1,0 +1,1 @@
+[WeGoodCharger操作说明书-英文版(20250709).pdf](https://github.com/user-attachments/files/21153417/WeGoodCharger.-.20250709.pdf)
